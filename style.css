@@ -498,6 +498,46 @@ img {
     flex-shrink: 0;
 }
 
+/* International phone field (intl-tel-input) — matches form inputs */
+.lead-form .iti {
+    width: 100%;
+    display: block;
+}
+
+.lead-form .iti input[type="tel"] {
+    width: 100%;
+}
+
+.lead-form .iti__selected-flag {
+    border-radius: 4px 0 0 4px;
+}
+
+.lead-form .iti--separate-dial-code .iti__selected-dial-code {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--cw-black);
+}
+
+/* GDPR consent note + inline form error */
+.lead-form .consent-note {
+    color: var(--cw-grey);
+    font-size: 10.5px;
+    line-height: 1.5;
+    margin: 2px 0 0;
+}
+
+.lead-form .form-error {
+    color: #c0392b;
+    background: rgba(192, 57, 43, 0.07);
+    border: 1px solid rgba(192, 57, 43, 0.2);
+    border-radius: 4px;
+    padding: 9px 12px;
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 1.4;
+    margin: 0;
+}
+
 /* Form Success State */
 .success-card {
     text-align: center;
